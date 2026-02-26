@@ -5,7 +5,6 @@ sidebar_label: Typologies
 sidebar_position: 6
 ---
 
-import ReactPlayer from 'react-player';
 
 Neste artigo, iremos orientá-lo através dos passos simples necessários para importar eficientemente os dados das tipologias, garantindo um processo de incorporação sem problemas.
 
@@ -14,7 +13,7 @@ O processo de importação das tipologias é o seguinte:
 - Acesse a seção de Manutenção.
 - E procure pela lista de Tipologias.
 
-<ReactPlayer controls muted url='/video/import-typologies.mov' />
+<video controls muted src='/video/import-typologies.mov' width="100%" />
 
 :::caution
 Para importar os dados corretamente, certifique-se de que não existam entradas duplicadas no sistema.

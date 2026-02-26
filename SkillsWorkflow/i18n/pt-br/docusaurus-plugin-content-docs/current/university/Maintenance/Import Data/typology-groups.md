@@ -5,7 +5,6 @@ sidebar_label: Grupos de tipologia
 sidebar_position: 7
 ---
 
-import ReactPlayer from 'react-player';
 
 Neste artigo, vamos guiá-lo através dos passos simples necessários para importar eficientemente os dados dos grupos de tipologia, assegurando um processo de integração sem problemas.
 
@@ -14,7 +13,7 @@ O processo de importação de grupos de tipologia:
 - Navegue até a seção de Manutenção.
 - Procure pela listagem de Grupos de Tipologia.
 
-<ReactPlayer controls muted url='/video/import-typology-group.mov' />
+<video controls muted src='/video/import-typology-group.mov' width="100%" />
 
 :::caution
 Para importar os dados corretamente, certifique-se de que não existam entradas duplicadas no sistema.

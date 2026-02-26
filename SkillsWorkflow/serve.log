@@ -1,0 +1,8 @@
+
+> skills-workflow@0.0.0 serve
+> docusaurus serve --port 3000
+
+
+ ------------------------------------------------------------------------------                                                                                                          Update available 3.8.1 → 3.9.2                                                                                                                 To upgrade Docusaurus packages with the latest version, run the                                       following command:                                     `npm i @docusaurus/core@latest @docusaurus/plugin-content-docs@latest                            @docusaurus/preset-classic@latest`                                                                                                         ------------------------------------------------------------------------------
+
+[SUCCESS] Serving "build" directory at: http://localhost:3000/

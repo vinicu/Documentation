@@ -5,7 +5,6 @@ sidebar_label: Typologies
 sidebar_position: 6
 ---
 
-import ReactPlayer from 'react-player';
 
 In this article, we will guide you through the simple steps required to efficiently import typology data, ensuring a seamless onboarding process.
 
@@ -14,7 +13,7 @@ The process of importing the typologies:
 - Navigate to Maintenance
 - And search for the Typologies list
 
-<ReactPlayer controls muted url='/video/import-typologies.mov' />
+<video controls muted src='/video/import-typologies.mov' width="100%" />
 
 :::caution
 To import the data correctly, make sure there are no duplicate entries in the system.

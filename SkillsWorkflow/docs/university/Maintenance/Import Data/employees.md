@@ -5,8 +5,6 @@ sidebar_label: Employees
 sidebar_position: 3
 ---
 
-import ReactPlayer from 'react-player';
-
 In this article, we walk you through the simple steps required to efficiently import your employee data, ensuring a smooth onboarding process.
 
 The employee importation process will:
@@ -14,7 +12,7 @@ The employee importation process will:
 - Create an employee
 - Link the employee to the User and Company
 
-<ReactPlayer controls muted url='/video/import-employee.mp4' />
+<video controls muted src='/video/import-employee.mp4' width="100%" />
 
 :::caution
 To import the data successfully, ensure that there is no duplicated entries in the system.

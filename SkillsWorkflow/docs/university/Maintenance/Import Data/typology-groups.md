@@ -5,7 +5,6 @@ sidebar_label: Typology groups
 sidebar_position: 7
 ---
 
-import ReactPlayer from 'react-player';
 
 In this article, we will guide you through the simple steps required to efficiently import typology group data, ensuring a smooth onboarding process.
 
@@ -14,7 +13,7 @@ The typology group import process:
 - Navigate to Maintenance.
 - And search for the Typology Group listing.
 
-<ReactPlayer controls muted url='/video/import-typology-group.mov' />
+<video controls muted src='/video/import-typology-group.mov' width="100%" />
 
 :::caution
 To import the data correctly, please ensure there are no duplicate entries in the system.
