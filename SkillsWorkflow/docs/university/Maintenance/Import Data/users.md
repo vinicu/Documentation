@@ -5,8 +5,6 @@ sidebar_label: Users
 sidebar_position: 8
 ---
 
-import ReactPlayer from 'react-player';
-
 In this article, we will guide you through the simple steps necessary to efficiently import user data, ensuring a seamless integration process.
 
 The user import process will:
@@ -14,7 +12,7 @@ The user import process will:
 - Create a user
 - Associate the user with the company, division, department, and typology.
 
-<ReactPlayer controls muted url='/video/Import_Users.mov' />
+<video controls muted src='/video/Import_Users.mov' width="100%"></video>
 
 :::caution
 To successfully import the data, ensure that there are no duplicate entries in the system.
