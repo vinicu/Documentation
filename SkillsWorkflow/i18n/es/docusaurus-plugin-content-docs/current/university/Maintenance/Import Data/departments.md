@@ -5,7 +5,6 @@ sidebar_label: Departamentos
 sidebar_position: 2
 ---
 
-import ReactPlayer from 'react-player';
 
 En este artículo, te guiaremos a través de los sencillos pasos necesarios para importar eficientemente los departamentos, asegurando un proceso de integración sin problemas.
 
@@ -14,7 +13,7 @@ El proceso de importación de departamentos realizará:
 - Crear el departamento
 - Asociarlo a la empresa, división configurada en el archivo de importación
 
-<ReactPlayer controls muted url='/video/Import_Department.mov' />
+<video controls muted src='/video/Import_Department.mov' width="100%" />
 
 :::caution
 Para importar los datos con éxito, asegúrate de que no existan entradas duplicadas en el sistema.

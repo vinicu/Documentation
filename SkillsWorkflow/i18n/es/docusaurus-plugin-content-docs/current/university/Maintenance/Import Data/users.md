@@ -5,7 +5,6 @@ sidebar_label: Usuarios
 sidebar_position: 8
 ---
 
-import ReactPlayer from 'react-player';
 
 En este artículo, te guiaremos a través de los simples pasos necesarios para importar eficientemente los datos de tus usuarios, asegurando un proceso de integración sin problemas.
 
@@ -14,7 +13,7 @@ El proceso de importación de usuarios incluirá:
 - Crear un usuario
 - Asociar al usuario con la empresa, división, departamento y tipología.
 
-<ReactPlayer controls muted url='/video/Import_Users.mov' />
+<video controls muted src='/video/Import_Users.mov' width="100%" />
 
 :::caution
 Para importar los datos con éxito, asegúrate de que no haya entradas duplicadas en el sistema.

@@ -5,7 +5,6 @@ sidebar_label: Projetos
 sidebar_position: 5
 ---
 
-import ReactPlayer from 'react-player';
 
 Neste artigo, iremos guiá-lo através dos passos simples necessários para importar eficientemente os projetos, garantindo um processo de integração sem problemas.
 
@@ -14,7 +13,7 @@ O processo de importação dos projetos irá:
 - Criar um projeto associado ao cliente.
 - Associar o estado definido no arquivo.
 
-<ReactPlayer controls muted url='/video/Import_Project.mov' />
+<video controls muted src='/video/Import_Project.mov' width="100%" />
 
 :::caution
 Para importar os dados com sucesso, certifique-se de que o workflow está criado com a etapa de início e fim definidas.

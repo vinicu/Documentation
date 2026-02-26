@@ -5,7 +5,6 @@ sidebar_label: Empleados
 sidebar_position: 3
 ---
 
-import ReactPlayer from 'react-player';
 
 En este artículo, le guiaremos a través de los sencillos pasos necesarios para importar de forma eficiente los datos de sus empleados, asegurando un proceso de incorporación sin problemas.
 
@@ -14,7 +13,7 @@ El proceso de importación de empleados:
 - Crear un empleado
 - Vincular el empleado al usuario y a la empresa
 
-<ReactPlayer controls muted url='/video/import-employee.mp4' />
+<video controls muted src='/video/import-employee.mp4' width="100%" />
 
 :::caution
 Para importar los datos correctamente, asegúrese de que no hay entradas duplicadas en el sistema.
