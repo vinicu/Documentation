@@ -1,5 +1,9 @@
 import { themes as prismThemes } from 'prism-react-renderer';
 
+try {
+  process.loadEnvFile();
+} catch (e) { }
+
 module.exports = {
   title: 'Skills Workflow’s Documentation',
   tagline: 'We are here to let you shine! Let´s get everything done',
@@ -147,9 +151,9 @@ module.exports = {
       copyright: `Copyright © ${new Date().getFullYear()} Skills Workflow`,
     },
     algolia: {
-      apiKey: "87094cef7d341d5684d9762da858c498",
-      indexName: "sw_documentation",
-      appId: "XB27C2B9IL",
+      apiKey: process.env.ALGOLIA_API_KEY,
+      indexName: process.env.ALGOLIA_INDEX_NAME,
+      appId: process.env.ALGOLIA_APP_ID,
       contextualSearch: true,
       selector: 'div#'
     }
